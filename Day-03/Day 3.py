@@ -1,8 +1,8 @@
 #operators precedence 
-#(10/2+5-6*3) ---> (5+5-18) --> 10-18 --> -8 
+(10/2+5-6*3) ---> (5+5-18) --> 10-18 --> -8 
 
-#2**3*2 --> 8*2  --> 16
-#5*2**3//4 --> 5*8//4 -->5*2 --> 10 
+2**3*2 --> 8*2  --> 16
+5*2**3//4 --> 5*8//4 -->5*2 --> 10 
 
 #operator associativity 
 #whan the operator are the same leval then we must have to follow  the diarection rule of execution that process 
