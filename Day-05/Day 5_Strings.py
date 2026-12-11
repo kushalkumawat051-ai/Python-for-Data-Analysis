@@ -1,12 +1,12 @@
-# s =  "String"
-# print(type(s))
+s =  "String"
+print(type(s))
 
-# a = "Apple"
-# print(a[0])
+a = "Apple"
+print(a[0])
 
-# a = "ELEPHANT"
-# # print(len(a))
-# print(b[len(b)-1])
+a = "ELEPHANT"
+print(len(a))
+print(b[len(b)-1])
 
 a = "This is a string"
 print(len(a))
