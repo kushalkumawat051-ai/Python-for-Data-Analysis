@@ -1,0 +1,33 @@
+🐍 Day 02 — Python Operators
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Python-blue?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Day-02-orange" alt="Day 02">
+  <img src="https://img.shields.io/badge/Status-Learning%20in%20Progress-success" alt="Learning in Progress">
+</p>🚀 My Python Learning Journey
+Learning Python step by step and building a strong foundation for Data Analytics and Data Science.
+
+📚 About This Lesson
+Day 02 is focused on understanding Python Operators. Operators are special symbols and keywords that help us perform calculations, compare values, combine conditions, and work with data.
+
+This lesson includes notes and practical code examples to understand how different operators work in Python.
+🎯 Topics Covered
+#	Topic	What I Practiced
+1️⃣	Arithmetic Operators	Addition, subtraction, multiplication, division, floor division, exponentiation and modulo
+2️⃣	Comparison Operators	Comparing values using ==, !=, >, <, >= and <=
+3️⃣	Logical Operators	Combining conditions with and, or and not
+4️⃣	Membership Operators	Checking whether an element exists using in and not in
+5️⃣	Assignment Operators	Assigning and updating values using =, +=, *= and other operators
+6️⃣	Bitwise Operators	Exploring bitwise operations such as &, `
+7️⃣	Identity Operators	Introductory practice with object identity and id()
+
+
+💻 Practice File
+📄 Day_02_Python_Operators.py
+
+The Python file contains examples and practice code for the topics listed above.
+▶️ How to Run
+1. Download or clone this repository.
+2. Open the project folder in VS Code.
+3. Open Day_02_Python_Operators.py.
+4. Run the file using Python.
+python Day_02_Python_Operators.py
