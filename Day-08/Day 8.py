@@ -1,38 +1,39 @@
 # String Methods 
 # lower , upper , title , capitalise , swapcase
 
-# st = " abc".strip()
-# print(len(st))
+st = " abc".strip()
+print(len(st))
 
-# st = "abc12"
-# for ch in st:
-#     if ch.isalpha():
-#      print("alphabet:",ch)
-#     else:
-#        print("Number:",ch)
+st = "abc12"
+for ch in st:
+     if ch.isalpha():
+      print("alphabet:",ch)
+     else:
+        print("Number:",ch)
 
 
 # Write a program to find the indax of n.
-# st = "elephant"
+st = "elephant"
 
-# for i in range(len(st)):
-#    if st[i] == "n":
-#       print("Indax of n in elephant:",i)
+for i in range(len(st)):
+    if st[i] == "n":
+       print("Indax of n in elephant:",i)
 
 
 # # For Loop In Line
-# # Using End=" "
-# for i in range(4):
-#    print("Hello", end= " ")
+ Using End=" "
+ for i in range(4):
+    print("Hello", end= " ")
 
-# print()
-# for i in range(4):
-#    print("Hello", end= " ")
-# print()
-# for i in range(4):
-#    print("Hello", end= " ")
-# print()
-# print("This is last line")
+ print()
+ for i in range(4):
+    print("Hello", end= " ")
+ print()
+
+ for i in range(4):
+    print("Hello", end= " ")
+ print()
+ print("This is last line")
 
 # Easy Way all print
 # outer Loop
@@ -46,20 +47,20 @@ for i in range(10):
 # is print 10 Times Line By Line 
 
 
-# for row in range(4):
-#     for i in range(4):
-#         print("*", end= " ")
-#     print()
+for row in range(4):
+     for i in range(4):
+         print("*", end= " ")
+     print()
 
-# for row in range(4):
-#     for i in range(4):
-#         print("1",end= " ")
-#     print()
+for row in range(4):
+     for i in range(4):
+         print("1",end= " ")
+      print()
 
-# for row in range(1,5):
-#     for i in range(4):
-#         print(row,end= " ")
-#     print()
+for row in range(1,5):
+     for i in range(4):
+         print(row,end= " ")
+     print()
 
 
 # Print 
@@ -67,10 +68,10 @@ for i in range(10):
 # 1 2 3 4
 # 1 2 3 4
 # 1 2 3 4
-# for row in range(1,4+1,1):
-#     for i in range(1,1+4,1):
-#         print(i,end= " ")
-#     print()  
+for row in range(1,4+1,1):
+     for i in range(1,1+4,1):
+         print(i,end= " ")
+     print()  
 
 for row in range(4):
     for col in range(4):
